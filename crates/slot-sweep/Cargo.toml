@@ -1,0 +1,25 @@
+[package]
+name = "slot-sweep"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Exact capacity analysis for timestamped resource reservations"
+license = "MIT"
+repository = "https://github.com/nicholas-ruest/slot-sweep"
+readme = "README.md"
+keywords = ["capacity", "scheduling", "jsonl", "cli"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+chrono = { version = "0.4.42", features = ["serde"] }
+clap = { version = "4.5.49", features = ["derive"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+thiserror = "2.0.17"
+toml = "0.9.8"
+
+[dev-dependencies]
+assert_cmd = "2.0.17"
+predicates = "3.1.3"
+tempfile = "3.23.0"
+

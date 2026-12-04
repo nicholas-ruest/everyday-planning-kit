@@ -1,0 +1,33 @@
+[package]
+name = "everyday-planning-kit"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Everyday Planning Kit: 5 tools in one Rust executable"
+license = "MIT"
+repository = "https://github.com/nicholas-ruest/everyday-planning-kit"
+
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[dependencies]
+clap = "4.5"
+fairtime = { path = "crates/fairtime" }
+slot-sweep = { path = "crates/slot-sweep" }
+carry-fit = { path = "crates/carry-fit" }
+kerfwise = { path = "crates/kerfwise" }
+wall-loom = { path = "crates/wall-loom" }
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
+tempfile = "3.23"
+serde_json = "1"
+
+[profile.release]
+lto = "thin"
+strip = "symbols"
+
+[lints.rust]
+unsafe_code = "forbid"

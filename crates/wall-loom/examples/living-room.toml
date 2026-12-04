@@ -1,0 +1,36 @@
+[wall]
+title = "Living Room Gallery Wall"
+width_mm = 3600
+height_mm = 2400
+margin_mm = 260
+gap_mm = 90
+
+[[frames]]
+id = "Atlas"
+width_mm = 610
+height_mm = 810
+
+[[frames]]
+id = "Coast"
+width_mm = 760
+height_mm = 510
+
+[[frames]]
+id = "Fern"
+width_mm = 410
+height_mm = 510
+
+[[frames]]
+id = "Night"
+width_mm = 510
+height_mm = 710
+
+[[frames]]
+id = "Field"
+width_mm = 610
+height_mm = 410
+
+[[frames]]
+id = "Study"
+width_mm = 360
+height_mm = 460

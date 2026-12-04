@@ -1,0 +1,5 @@
+[pools.build]
+capacity = 4
+
+[pools.gpu]
+capacity = 8

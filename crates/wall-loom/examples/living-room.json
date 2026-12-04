@@ -1,0 +1,264 @@
+{
+  "title": "Living Room Gallery Wall",
+  "wall_width_mm": 3600.0,
+  "wall_height_mm": 2400.0,
+  "margin_mm": 260.0,
+  "gap_mm": 90.0,
+  "candidates": [
+    {
+      "strategy": "aspect-wide-first",
+      "rows": 2,
+      "score": 77.073,
+      "layout_width_mm": 1960.0,
+      "layout_height_mm": 1410.0,
+      "placements": [
+        {
+          "id": "Coast",
+          "x_mm": 820.0,
+          "y_mm": 495.0,
+          "width_mm": 760.0,
+          "height_mm": 510.0
+        },
+        {
+          "id": "Field",
+          "x_mm": 1670.0,
+          "y_mm": 545.0,
+          "width_mm": 610.0,
+          "height_mm": 410.0
+        },
+        {
+          "id": "Fern",
+          "x_mm": 2370.0,
+          "y_mm": 495.0,
+          "width_mm": 410.0,
+          "height_mm": 510.0
+        },
+        {
+          "id": "Study",
+          "x_mm": 970.0,
+          "y_mm": 1270.0,
+          "width_mm": 360.0,
+          "height_mm": 460.0
+        },
+        {
+          "id": "Atlas",
+          "x_mm": 1420.0,
+          "y_mm": 1095.0,
+          "width_mm": 610.0,
+          "height_mm": 810.0
+        },
+        {
+          "id": "Night",
+          "x_mm": 2120.0,
+          "y_mm": 1145.0,
+          "width_mm": 510.0,
+          "height_mm": 710.0
+        }
+      ]
+    },
+    {
+      "strategy": "area-desc",
+      "rows": 2,
+      "score": 74.097,
+      "layout_width_mm": 2060.0,
+      "layout_height_mm": 1410.0,
+      "placements": [
+        {
+          "id": "Atlas",
+          "x_mm": 770.0,
+          "y_mm": 495.0,
+          "width_mm": 610.0,
+          "height_mm": 810.0
+        },
+        {
+          "id": "Coast",
+          "x_mm": 1470.0,
+          "y_mm": 645.0,
+          "width_mm": 760.0,
+          "height_mm": 510.0
+        },
+        {
+          "id": "Night",
+          "x_mm": 2320.0,
+          "y_mm": 545.0,
+          "width_mm": 510.0,
+          "height_mm": 710.0
+        },
+        {
+          "id": "Field",
+          "x_mm": 1020.0,
+          "y_mm": 1445.0,
+          "width_mm": 610.0,
+          "height_mm": 410.0
+        },
+        {
+          "id": "Fern",
+          "x_mm": 1720.0,
+          "y_mm": 1395.0,
+          "width_mm": 410.0,
+          "height_mm": 510.0
+        },
+        {
+          "id": "Study",
+          "x_mm": 2220.0,
+          "y_mm": 1420.0,
+          "width_mm": 360.0,
+          "height_mm": 460.0
+        }
+      ]
+    },
+    {
+      "strategy": "height-desc",
+      "rows": 2,
+      "score": 74.097,
+      "layout_width_mm": 2060.0,
+      "layout_height_mm": 1410.0,
+      "placements": [
+        {
+          "id": "Atlas",
+          "x_mm": 770.0,
+          "y_mm": 495.0,
+          "width_mm": 610.0,
+          "height_mm": 810.0
+        },
+        {
+          "id": "Night",
+          "x_mm": 1470.0,
+          "y_mm": 545.0,
+          "width_mm": 510.0,
+          "height_mm": 710.0
+        },
+        {
+          "id": "Coast",
+          "x_mm": 2070.0,
+          "y_mm": 645.0,
+          "width_mm": 760.0,
+          "height_mm": 510.0
+        },
+        {
+          "id": "Fern",
+          "x_mm": 1020.0,
+          "y_mm": 1395.0,
+          "width_mm": 410.0,
+          "height_mm": 510.0
+        },
+        {
+          "id": "Study",
+          "x_mm": 1520.0,
+          "y_mm": 1420.0,
+          "width_mm": 360.0,
+          "height_mm": 460.0
+        },
+        {
+          "id": "Field",
+          "x_mm": 1970.0,
+          "y_mm": 1445.0,
+          "width_mm": 610.0,
+          "height_mm": 410.0
+        }
+      ]
+    },
+    {
+      "strategy": "input",
+      "rows": 2,
+      "score": 70.795,
+      "layout_width_mm": 1960.0,
+      "layout_height_mm": 1610.0,
+      "placements": [
+        {
+          "id": "Atlas",
+          "x_mm": 820.0,
+          "y_mm": 395.0,
+          "width_mm": 610.0,
+          "height_mm": 810.0
+        },
+        {
+          "id": "Coast",
+          "x_mm": 1520.0,
+          "y_mm": 545.0,
+          "width_mm": 760.0,
+          "height_mm": 510.0
+        },
+        {
+          "id": "Fern",
+          "x_mm": 2370.0,
+          "y_mm": 545.0,
+          "width_mm": 410.0,
+          "height_mm": 510.0
+        },
+        {
+          "id": "Night",
+          "x_mm": 970.0,
+          "y_mm": 1295.0,
+          "width_mm": 510.0,
+          "height_mm": 710.0
+        },
+        {
+          "id": "Field",
+          "x_mm": 1570.0,
+          "y_mm": 1445.0,
+          "width_mm": 610.0,
+          "height_mm": 410.0
+        },
+        {
+          "id": "Study",
+          "x_mm": 2270.0,
+          "y_mm": 1420.0,
+          "width_mm": 360.0,
+          "height_mm": 460.0
+        }
+      ]
+    },
+    {
+      "strategy": "input-reversed",
+      "rows": 2,
+      "score": 70.795,
+      "layout_width_mm": 1960.0,
+      "layout_height_mm": 1610.0,
+      "placements": [
+        {
+          "id": "Study",
+          "x_mm": 970.0,
+          "y_mm": 520.0,
+          "width_mm": 360.0,
+          "height_mm": 460.0
+        },
+        {
+          "id": "Field",
+          "x_mm": 1420.0,
+          "y_mm": 545.0,
+          "width_mm": 610.0,
+          "height_mm": 410.0
+        },
+        {
+          "id": "Night",
+          "x_mm": 2120.0,
+          "y_mm": 395.0,
+          "width_mm": 510.0,
+          "height_mm": 710.0
+        },
+        {
+          "id": "Fern",
+          "x_mm": 820.0,
+          "y_mm": 1345.0,
+          "width_mm": 410.0,
+          "height_mm": 510.0
+        },
+        {
+          "id": "Coast",
+          "x_mm": 1320.0,
+          "y_mm": 1345.0,
+          "width_mm": 760.0,
+          "height_mm": 510.0
+        },
+        {
+          "id": "Atlas",
+          "x_mm": 2170.0,
+          "y_mm": 1195.0,
+          "width_mm": 610.0,
+          "height_mm": 810.0
+        }
+      ]
+    }
+  ]
+}
