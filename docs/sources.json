@@ -1,0 +1,42 @@
+[
+  {
+    "name": "fairtime",
+    "repository": "https://github.com/nicholas-ruest/fairtime",
+    "revision": "0a5af2eccb633389eb46248e80cdfda50dacd4c5",
+    "license": "MIT",
+    "description": "Plan fair rotating meeting times across UTC offsets",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "slot-sweep",
+    "repository": "https://github.com/nicholas-ruest/slot-sweep",
+    "revision": "c47452e61ab0dfdbe5bfe57077a51820952baf21",
+    "license": "MIT",
+    "description": "Exact capacity analysis for timestamped resource reservations",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "carry-fit",
+    "repository": "https://github.com/nicholas-ruest/carry-fit",
+    "revision": "a85cee5e1d7e703993a5635251b1d44a2eb1350d",
+    "license": "MIT",
+    "description": "Exact constraint-aware packing-list optimizer",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "kerfwise",
+    "repository": "https://github.com/nicholas-ruest/kerfwise",
+    "revision": "f991fa70ce58744ff5970d37fdce2a8d64db32cd",
+    "license": "MIT",
+    "description": "Deterministic one-dimensional stock cutting plans with kerf-aware SVG sheets",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  },
+  {
+    "name": "wall-loom",
+    "repository": "https://github.com/nicholas-ruest/wall-loom",
+    "revision": "6e9b3fdeed56dd9ee89782502a207ca490d1c913",
+    "license": "MIT",
+    "description": "Plan balanced gallery-wall layouts and render dimensioned SVG previews",
+    "changes": "CLI moved into shared module; original binary delegates to it. Domain library unchanged except module export. Release profile centralized; deprecated test binary lookup modernized."
+  }
+]

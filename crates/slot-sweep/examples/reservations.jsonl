@@ -1,0 +1,3 @@
+{"id":"compile-a","pool":"build","start":"2026-10-12T10:00:00Z","end":"2026-10-12T10:10:00Z","units":3}
+{"id":"compile-b","pool":"build","start":"2026-10-12T10:04:00Z","end":"2026-10-12T10:07:00Z","units":2}
+{"id":"training","pool":"gpu","start":"2026-10-12T10:00:00Z","end":"2026-10-12T10:20:00Z","units":6}

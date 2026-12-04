@@ -1,0 +1,20 @@
+[package]
+name = "wall-loom"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Plan balanced gallery-wall layouts and render dimensioned SVG previews"
+license = "MIT"
+repository = "https://github.com/nicholas-ruest/wall-loom"
+keywords = ["layout", "svg", "gallery-wall", "planner"]
+categories = ["command-line-utilities", "graphics"]
+
+[dependencies]
+clap = { version = "4.5.53", features = ["derive"] }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "1.0.145"
+thiserror = "2.0.17"
+toml = "0.9.8"
+
+[dev-dependencies]
+
