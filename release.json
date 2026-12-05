@@ -1,0 +1,25 @@
+{
+  "kit": "everyday-planning-kit",
+  "components": [
+    {
+      "name": "fairtime",
+      "version": "0.1.0"
+    },
+    {
+      "name": "slot-sweep",
+      "version": "0.1.0"
+    },
+    {
+      "name": "carry-fit",
+      "version": "0.1.0"
+    },
+    {
+      "name": "kerfwise",
+      "version": "0.1.0"
+    },
+    {
+      "name": "wall-loom",
+      "version": "0.1.0"
+    }
+  ]
+}

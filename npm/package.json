@@ -1,0 +1,38 @@
+{
+  "name": "@nicholas-ruest/everyday-planning-kit",
+  "version": "0.1.0",
+  "description": "Everyday Planning Kit: 5 tools in one Rust executable",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nicholas-ruest/everyday-planning-kit.git",
+    "directory": "npm"
+  },
+  "homepage": "https://github.com/nicholas-ruest/everyday-planning-kit#readme",
+  "bugs": {
+    "url": "https://github.com/nicholas-ruest/everyday-planning-kit/issues"
+  },
+  "bin": {
+    "everyday-planning-kit": "bin/cli.cjs"
+  },
+  "files": [
+    "bin/",
+    "platforms.json",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "optionalDependencies": {
+    "@nicholas-ruest/everyday-planning-kit-linux-x64": "0.1.0",
+    "@nicholas-ruest/everyday-planning-kit-linux-arm64": "0.1.0",
+    "@nicholas-ruest/everyday-planning-kit-darwin-x64": "0.1.0",
+    "@nicholas-ruest/everyday-planning-kit-darwin-arm64": "0.1.0",
+    "@nicholas-ruest/everyday-planning-kit-win32-x64": "0.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
